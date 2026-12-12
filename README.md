@@ -36,7 +36,7 @@ La planilla se recorre en orden, hoja por hoja:
 2. **Migración a Google Sheets.** Para que el dashboard fuera interactivo y se pudiera compartir con un link, lo pasé a Google Sheets. En la conversión se pierden las tablas dinámicas y los filtros de Excel.
 3. **Automatización con Apps Script.** En vez de rearmar todo a mano, escribí un script que genera en segundos 9 tablas dinámicas, los gráficos, los indicadores y 3 filtros conectados entre sí (Período, Género y Patología). Si cambian los datos, se vuelve a ejecutar y el tablero se arma solo.
 
-**Resultado:** un proceso que llevaba horas de trabajo manual pasa a ser repetible y queda documentado en [`scripts/dashboard_interactivo.gs`](scripts/dashboard_interactivo.gs). El paso a paso para hacerlo a mano está en [`docs/dashboard-en-google-sheets.md`](docs/dashboard-en-google-sheets.md).
+**Resultado:** un proceso que llevaba horas de trabajo manual pasa a ser repetible y queda documentado en [`scripts/dashboard_interactivo.gs`](scripts/dashboard_interactivo.gs). 
 
 ## `05` Hallazgos
 
