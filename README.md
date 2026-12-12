@@ -67,9 +67,7 @@ admisiones-hospitalarias-excel/
 ├── planilla/
 │   └── admisiones-hospitalarias.xlsx   libro completo: base, depuración, preguntas y dashboard
 ├── scripts/
-│   └── dashboard_interactivo.gs        Apps Script que arma la versión interactiva en Google Sheets
-├── docs/
-│   └── dashboard-en-google-sheets.md   guía para armarla a mano, paso a paso
+│   └── dashboard_interactivo.gs        Apps Script que arma la versión interactiva en Google Sheet
 ├── assets/
 │   ├── portada.svg                     portada del README
 │   └── dashboard.png                   captura del dashboard
