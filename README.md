@@ -1,9 +1,9 @@
-![Admisiones hospitalarias: 10.000 pacientes, 2018–2023](assets/portada.svg)
+![Admisiones hospitalarias: 10.000 pacientes, 2018–2023](assets/portada.svg?v=2)
 
 [![Excel](https://img.shields.io/badge/Excel-dashboard-2F5249?style=flat-square&logo=microsoftexcel&logoColor=white)](planilla/admisiones-hospitalarias.xlsx)
 [![Apps Script](https://img.shields.io/badge/Apps_Script-automatización-2F5249?style=flat-square&logo=googleappsscript&logoColor=white)](scripts/dashboard_interactivo.gs)
 [![Estado](https://img.shields.io/badge/estado-terminado-1E2A27?style=flat-square)](#)
-[![Portfolio](https://img.shields.io/badge/ver_en_el_portfolio-E8B4B0?style=flat-square)](https://soto-noelia.github.io/proyecto-excel.html)
+[![Portfolio](https://img.shields.io/badge/ver_en_el_portfolio-9DB4A4?style=flat-square)](https://soto-noelia.github.io/proyecto-excel.html)
 
 **Proyecto que parte de una base cruda de 10.000 admisiones hospitalarias, la depura y responde preguntas de negocio en Excel, y después lleva el dashboard a Google Sheets como tablero interactivo, armado automáticamente con Apps Script.**
 
